@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-09",
+  "competitions": [
+    {
+      "id": "ITA-SA",
+      "name": "Serie A",
+      "country": "IT",
+      "sport": "calcio",
+      "apiRef": {
+        "provider": "football-data",
+        "code": "SA"
+      }
+    }
+  ],
+  "broadcasters": [
+    {
+      "id": "rai-radio1",
+      "name": "Rai Radio 1",
+      "country": "IT",
+      "scope": "nazionale",
+      "site": "https://www.raiplaysound.it",
+      "geoblock": "possibile",
+      "streams": [
+        {
+          "url": "https://icestreaming.rai.it/1.mp3",
+          "format": "mp3",
+          "bitrate": 256,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Tutto il calcio minuto per minuto"
+    },
+    {
+      "id": "rai-radio1-sport",
+      "name": "Rai Radio 1 Sport",
+      "country": "IT",
+      "scope": "nazionale",
+      "site": "https://www.raiplaysound.it",
+      "geoblock": "possibile",
+      "streams": [
+        {
+          "url": "https://icestreaming.rai.it/13.mp3",
+          "format": "mp3",
+          "bitrate": 256,
+          "priority": 1
+        },
+        {
+          "url": "https://icestr-9511ff7r45b03c2.rai.it/13.mp3",
+          "format": "mp3",
+          "bitrate": 256,
+          "priority": 2
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Canale sport solo web: verificare quali partite trasmette"
+    },
+    {
+      "id": "radio-crc",
+      "name": "Radio CRC",
+      "country": "IT",
+      "scope": "locale",
+      "site": "https://www.radiocrc.com",
+      "geoblock": "no",
+      "streams": [
+        {
+          "url": "https://stream9.xdevel.com/audio2s975936-745/stream/icecast.audio",
+          "format": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Napoli"
+    },
+    {
+      "id": "radio-marte",
+      "name": "Radio Marte",
+      "country": "IT",
+      "scope": "locale",
+      "site": null,
+      "geoblock": "no",
+      "streams": [
+        {
+          "url": "https://stream1.xdevel.com/audio0s975753-313/stream/icecast.audio",
+          "format": "mp3",
+          "bitrate": null,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Napoli"
+    },
+    {
+      "id": "radio-mana-sport-roma",
+      "name": "Radio Manà Manà Sport",
+      "country": "IT",
+      "scope": "locale",
+      "site": null,
+      "geoblock": "no",
+      "streams": [
+        {
+          "url": "https://stream10.xdevel.com/audio2s975363-2142/stream/icecast.audio",
+          "format": "aac",
+          "bitrate": null,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Roma"
+    },
+    {
+      "id": "radio-romanista",
+      "name": "Radio Romanista",
+      "country": "IT",
+      "scope": "locale",
+      "site": null,
+      "geoblock": "no",
+      "streams": [
+        {
+          "url": "https://romanista.newradio.it/stream",
+          "format": "aac",
+          "bitrate": 64,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Roma"
+    },
+    {
+      "id": "radio-olympia",
+      "name": "Radio Olympia",
+      "country": "IT",
+      "scope": "locale",
+      "site": "https://radioolympia.it",
+      "geoblock": "no",
+      "streams": [
+        {
+          "url": "https://sr6.inmystream.it/proxy/radiosonica2?mp=/stream",
+          "format": "aac",
+          "bitrate": 32,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Lazio"
+    },
+    {
+      "id": "radio-bianconera",
+      "name": "Radio Bianconera",
+      "country": "IT",
+      "scope": "locale",
+      "site": null,
+      "geoblock": "no",
+      "streams": [
+        {
+          "url": "https://stream.tmwradio.com/bianconera.aac",
+          "format": "aac",
+          "bitrate": 64,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Juventus"
+    },
+    {
+      "id": "lady-radio",
+      "name": "Lady Radio",
+      "country": "IT",
+      "scope": "locale",
+      "site": null,
+      "geoblock": "no",
+      "streams": [
+        {
+          "url": "https://stream4.xdevel.com/audio0s978435-2634/stream/icecast.audio",
+          "format": "mp3",
+          "bitrate": null,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Fiorentina"
+    }
+  ],
+  "teams": [
+    {
+      "id": "ITA-ATA",
+      "name": "Atalanta",
+      "shortName": "ATA",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-BOL",
+      "name": "Bologna",
+      "shortName": "BOL",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-CAG",
+      "name": "Cagliari",
+      "shortName": "CAG",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-COM",
+      "name": "Como",
+      "shortName": "COM",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-FIO",
+      "name": "Fiorentina",
+      "shortName": "FIO",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": [
+        "lady-radio"
+      ]
+    },
+    {
+      "id": "ITA-FRO",
+      "name": "Frosinone",
+      "shortName": "FRO",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-GEN",
+      "name": "Genoa",
+      "shortName": "GEN",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-INT",
+      "name": "Inter",
+      "shortName": "INT",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-JUV",
+      "name": "Juventus",
+      "shortName": "JUV",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": [
+        "radio-bianconera"
+      ]
+    },
+    {
+      "id": "ITA-LAZ",
+      "name": "Lazio",
+      "shortName": "LAZ",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": [
+        "radio-olympia"
+      ]
+    },
+    {
+      "id": "ITA-LEC",
+      "name": "Lecce",
+      "shortName": "LEC",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-MIL",
+      "name": "Milan",
+      "shortName": "MIL",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-MON",
+      "name": "Monza",
+      "shortName": "MON",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-NAP",
+      "name": "Napoli",
+      "shortName": "NAP",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": [
+        "radio-crc",
+        "radio-marte"
+      ]
+    },
+    {
+      "id": "ITA-PAR",
+      "name": "Parma",
+      "shortName": "PAR",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-ROM",
+      "name": "Roma",
+      "shortName": "ROM",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": [
+        "radio-mana-sport-roma",
+        "radio-romanista"
+      ]
+    },
+    {
+      "id": "ITA-SAS",
+      "name": "Sassuolo",
+      "shortName": "SAS",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-TOR",
+      "name": "Torino",
+      "shortName": "TOR",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-UDI",
+      "name": "Udinese",
+      "shortName": "UDI",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    },
+    {
+      "id": "ITA-VEN",
+      "name": "Venezia",
+      "shortName": "VEN",
+      "apiRef": {
+        "provider": "football-data",
+        "id": null
+      },
+      "broadcasters": []
+    }
+  ],
+  "competitionRules": [
+    {
+      "competition": "ITA-SA",
+      "broadcasters": [
+        "rai-radio1"
+      ],
+      "coverage": "collegamenti",
+      "note": "Radio 1 a collegamenti; le locali seguono la propria squadra."
+    }
+  ],
+  "overrides": []
+}
