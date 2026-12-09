@@ -181,6 +181,24 @@
       ],
       "verifiedAt": "2026-12-10",
       "note": "Fiorentina"
+    },
+    {
+      "id": "radio-kiss-kiss-napoli",
+      "name": "Radio Kiss Kiss Napoli",
+      "country": "IT",
+      "scope": "locale",
+      "site": null,
+      "geoblock": "no",
+      "streams": [
+        {
+          "url": "https://kisskiss.fluidstream.eu/KKNapoli.mp3",
+          "format": "mp3",
+          "bitrate": 128,
+          "priority": 1
+        }
+      ],
+      "verifiedAt": null,
+      "note": "Napoli"
     }
   ],
   "teams": [
@@ -330,7 +348,8 @@
       },
       "broadcasters": [
         "radio-crc",
-        "radio-marte"
+        "radio-marte",
+        "radio-kiss-kiss-napoli"
       ]
     },
     {
