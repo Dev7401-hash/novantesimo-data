@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "competitions": [
     {
       "id": "ITA-SA",
@@ -29,7 +29,7 @@
           "priority": 1
         }
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-10",
       "note": "Tutto il calcio minuto per minuto"
     },
     {
@@ -71,7 +71,7 @@
           "priority": 1
         }
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-10",
       "note": "Napoli"
     },
     {
@@ -89,7 +89,7 @@
           "priority": 1
         }
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-10",
       "note": "Napoli"
     },
     {
@@ -107,7 +107,7 @@
           "priority": 1
         }
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-10",
       "note": "Roma"
     },
     {
@@ -125,7 +125,7 @@
           "priority": 1
         }
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-10",
       "note": "Roma"
     },
     {
@@ -143,7 +143,7 @@
           "priority": 1
         }
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-10",
       "note": "Lazio"
     },
     {
@@ -161,7 +161,7 @@
           "priority": 1
         }
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-10",
       "note": "Juventus"
     },
     {
@@ -179,7 +179,7 @@
           "priority": 1
         }
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-10",
       "note": "Fiorentina"
     }
   ],
